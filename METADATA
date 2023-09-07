@@ -1,0 +1,19 @@
+name: "googletest_macro"
+description: "Procedural macros for GoogleTest Rust"
+third_party {
+  identifier {
+    type: "crates.io"
+    value: "https://crates.io/crates/googletest_macro"
+  }
+  identifier {
+    type: "Archive"
+    value: "https://static.crates.io/crates/googletest_macro/googletest_macro-0.10.0.crate"
+  }
+  version: "0.10.0"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2023
+    month: 9
+    day: 1
+  }
+}
