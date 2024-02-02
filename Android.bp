@@ -5,7 +5,7 @@ rust_proc_macro {
     name: "libgoogletest_macro",
     crate_name: "googletest_macro",
     cargo_env_compat: true,
-    cargo_pkg_version: "0.10.0",
+    cargo_pkg_version: "0.11.0",
     srcs: ["src/lib.rs"],
     edition: "2021",
     rustlibs: [
