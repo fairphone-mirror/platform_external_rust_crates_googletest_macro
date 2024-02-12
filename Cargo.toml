@@ -12,7 +12,7 @@
 [package]
 edition = "2021"
 name = "googletest_macro"
-version = "0.10.0"
+version = "0.11.0"
 authors = ["Bradford Hovinen <hovinen@google.com>"]
 description = "Procedural macros for GoogleTest Rust"
 readme = "README.md"
@@ -28,15 +28,14 @@ categories = [
 ]
 license = "Apache-2.0"
 repository = "https://github.com/google/googletest-rust"
-resolver = "1"
 
 [lib]
 name = "googletest_macro"
 proc-macro = true
 
 [dependencies.quote]
-version = "1.0.21"
+version = "1.0.33"
 
 [dependencies.syn]
-version = "2.0.10"
+version = "2.0.39"
 features = ["full"]
